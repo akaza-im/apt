@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Akaza APT リポジトリ</title>
+<h1>Akaza APT リポジトリ</h1>
+<p>日本語入力 <a href="https://github.com/akaza-im/akaza">Akaza</a> を、Ubuntu 22.04 以降と Pop!_OS などの派生ディストリビューション (amd64) にインストールするためのリポジトリです。</p>
+<pre>
+sudo install -d -m 0755 /etc/apt/keyrings
+sudo wget -O /etc/apt/keyrings/akaza.asc https://akaza-im.github.io/apt/akaza.asc
+sudo wget -O /etc/apt/sources.list.d/akaza.sources https://akaza-im.github.io/apt/akaza.sources
+sudo apt update
+sudo apt install ibus-akaza
+ibus restart
+</pre>
+<p>更新は <code>sudo apt update &amp;&amp; sudo apt upgrade</code> です。</p>
+</html>
